@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Food Redistribution Platform</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+        }
+
+        header {
+            background-color: #1e8449;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #145a32;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px;
+            background: white;
+            margin: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #1e8449;
+        }
+
+        .plans {
+            display: flex;
+            gap: 20px;
+        }
+
+        .plan-box {
+            flex: 1;
+            padding: 20px;
+            border: 2px solid #1e8449;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        button {
+            background-color: #1e8449;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        footer {
+            background-color: #145a32;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .impact-box {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Smart Food Redistribution Platform</h1>
+    <p>Reducing Waste | Feeding Lives | Promoting Sustainability</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#plans">Subscription Plans</a>
+    <a href="#restaurant">Restaurant</a>
+    <a href="#ngo">NGO</a>
+    <a href="#impact">Impact</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Our Platform</h2>
+    <p>
+        Our technology-driven platform connects restaurants with NGOs through 
+        a centralized cloud system managed by one Headquarter and seven regional hubs.
+        The system automates food pickup, packaging distribution, subscription billing,
+        and impact tracking in real-time.
+    </p>
+</section>
+
+<section id="plans">
+    <h2>Subscription Plans</h2>
+
+    <div class="plans">
+        <div class="plan-box">
+            <h3>Eco Plan</h3>
+            <p>₹4,500 / month</p>
+            <p>Eco-friendly packaging supply</p>
+            <button>Select Plan</button>
+        </div>
+
+        <div class="plan-box">
+            <h3>Food Plan</h3>
+            <p>₹7,500 / month</p>
+            <p>Food pickup & redistribution</p>
+            <button>Select Plan</button>
+        </div>
+
+        <div class="plan-box">
+            <h3>Food + Eco Plan</h3>
+            <p>₹9,500 / month</p>
+            <p>Complete solution package</p>
+            <button>Select Plan</button>
+        </div>
+    </div>
+</section>
+
+<section id="restaurant">
+    <h2>Restaurant Registration</h2>
+
+    <form>
+        <label>Restaurant Name:</label>
+        <input type="text" placeholder="Enter Restaurant Name">
+
+        <label>GST Number:</label>
+        <input type="text" placeholder="Enter GST">
+
+        <label>Address:</label>
+        <input type="text" placeholder="Enter Address">
+
+        <label>Contact Number:</label>
+        <input type="text" placeholder="Enter Phone Number">
+
+        <label>Select Plan:</label>
+        <select>
+            <option>Eco Plan - ₹4,500</option>
+            <option>Food Plan - ₹7,500</option>
+            <option>Food + Eco Plan - ₹9,500</option>
+        </select>
+
+        <button type="submit">Register & Pay</button>
+    </form>
+</section>
+
+<section id="ngo">
+    <h2>NGO Registration</h2>
+
+    <form>
+        <label>NGO Name:</label>
+        <input type="text" placeholder="Enter NGO Name">
+
+        <label>Registration Certificate Upload:</label>
+        <input type="file">
+
+        <label>Select Model:</label>
+        <select>
+            <option>₹2,000 Monthly Plan</option>
+            <option>₹300 per kg Model</option>
+        </select>
+
+        <button type="submit">Submit for Verification</button>
+    </form>
+</section>
+
+<section id="impact">
+    <h2>Live Impact Tracker</h2>
+
+    <div class="impact-box">
+        <div>
+            <h3>250,000 kg</h3>
+            <p>Food Saved</p>
+        </div>
+
+        <div>
+            <h3>1,200,000</h3>
+            <p>Meals Distributed</p>
+        </div>
+
+        <div>
+            <h3>420 Tons</h3>
+            <p>CO₂ Reduced</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Query & Support</h2>
+
+    <form>
+        <label>Your Name:</label>
+        <input type="text">
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Issue Type:</label>
+        <select>
+            <option>Pickup Delay</option>
+            <option>Payment Issue</option>
+            <option>Packaging Complaint</option>
+        </select>
+
+        <label>Describe Your Issue:</label>
+        <input type="text">
+
+        <button type="submit">Submit Ticket</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Smart Food Redistribution Platform | Headquarter + 7 Regional Hubs</p>
+</footer>
+
+</body>
+</html>
